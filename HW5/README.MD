@@ -1,0 +1,1 @@
+Сделал 24 запроса с агрегатными функциями и группировками: COUNT, SUM, AVG, MIN, MAX, STRING_AGG, GROUP BY, HAVING, GROUPING SETS, ROLLUP, CUBE и полный запрос с SELECT, FROM, WHERE, GROUP BY, HAVING и ORDER BY.
