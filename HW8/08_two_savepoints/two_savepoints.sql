@@ -1,0 +1,17 @@
+BEGIN;
+INSERT INTO Service (ID, Name, description) VALUES (8, 'Test Service', 'Test');
+SAVEPOINT sp1;
+UPDATE RoomType SET pricePerNight = 55 WHERE roomType = 'Single';
+SAVEPOINT sp2;
+INSERT INTO Service (ID, Name, description) VALUES (9, 'Test Service 2', 'Test');
+UPDATE RoomType SET pricePerNight = 160 WHERE roomType = 'Suite';
+ROLLBACK TO SAVEPOINT sp2;
+SELECT COUNT(*) AS service_9 FROM Service WHERE ID = 9;
+SELECT pricePerNight FROM RoomType WHERE roomType = 'Single';
+ROLLBACK TO SAVEPOINT sp1;
+SELECT pricePerNight FROM RoomType WHERE roomType = 'Single';
+SELECT COUNT(*) AS service_8 FROM Service WHERE ID = 8;
+COMMIT;
+SELECT COUNT(*) AS service_8_after FROM Service WHERE ID = 8;
+SELECT COUNT(*) AS service_9_after FROM Service WHERE ID = 9;
+SELECT roomType, pricePerNight FROM RoomType WHERE roomType IN ('Single', 'Suite') ORDER BY roomType;

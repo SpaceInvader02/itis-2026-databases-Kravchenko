@@ -1,0 +1,4 @@
+BEGIN;
+UPDATE Guest SET phone = '111-111-1111' WHERE ID = 4;
+SELECT pg_sleep(5);
+ROLLBACK;
