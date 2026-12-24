@@ -1,0 +1,1 @@
+Сделал 34 запроса на тему SELECT и JOIN: SELECT, вычисляемые столбцы, математические функции, WHERE, логические операции, BETWEEN и IN, ORDER BY, LIKE, DISTINCT, LIMIT и OFFSET, SELECT с CASE, INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, CROSS JOIN и выборка из нескольких таблиц.
